@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: dbt_schema
+    database: AIRBNB
+    schema: STAGING
+    tables:
+      - name: listings
+      - name: bookings
+      - name: hosts
